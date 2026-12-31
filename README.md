@@ -1,74 +1,64 @@
-🎆 Happy New Year 2027 — Cinema Edition
+# Happy New Year 2027 — Interactive Fireworks & Dot-Pixel Showcase
 
-An interactive, single-file HTML5 Canvas fireworks celebration featuring a 12.6-second choreographed show, pure dot-pixel spark-matrix typography, a multi-layered city skyline with real-time water reflections, physics-based firework bursts, and synthesized Web Audio sound effects.
+A self-contained, responsive **HTML5 Canvas** animation celebrating **New Year 2027**. It features a 12.6-second choreographed fireworks show with physics-based particles, dot-pixel spark typography, a midnight clock tower skyline, real-time water reflections, and interactive tap-to-launch rockets—with zero external dependencies.
 
-✨ Features
+---
 
-12.6-Second Choreographed Show:
+## Features
 
-0.0s – 2.25s: Center golden rocket launch paired with a dot-pixel countdown (3, 2, 1) in the upper sky.
+* **12.6-Second Choreographed Show:**
+  * **0.0s – 2.25s:** Center rocket launch with a dot-pixel countdown (`3, 2, 1`) and a clock tower approaching midnight.
+  * **2.25s – 4.1s:** Main golden burst surrounded by 6 satellite rings.
+  * **4.1s – 9.5s:** Dot-pixel spark-matrix typography forming **"Happy New Year 2027"** accompanied by side fireworks.
+  * **9.0s – 12.6s:** Golden willow finale salvo with drifting embers and water reflections.
+* **Dot-Pixel Spark Typography:** Text is sampled onto a pixel grid and animated with smooth assembly, subtle shimmer waves, and drifting fade-outs.
+* **Natural Midnight Aesthetic:** Matte charcoal skyline, warm tungsten window lights, calm twilight haze, and three switchable non-neon palettes (**Champagne Gold**, **Warm Ember**, and **Silver Night**).
+* **Interactive Controls:** Click or tap anywhere in the sky to launch custom fireworks, scrub the timeline, pause/play, replay, or toggle synthesized Web Audio API sound effects.
+* **Fully Responsive:** Adapts to mobile phones, tablets, laptops, and ultra-wide desktops using `100dvh`, safe-area insets, a debounced `ResizeObserver`, and adaptive particle budgets.
 
-2.25s – 4.8s: Massive golden chrysanthemum burst surrounded by 6 jewel-toned satellite fireworks, smoke clouds, and shockwave rings.
+---
 
-4.6s – 9.2s: Pure dot-pixel spark-matrix "Happy New Year" and "2027" text that swirls in, twinkles with glow halos, and drifts away as falling embers alongside side bursts.
+## How to Run
 
-9.0s – 12.6s: Grand golden willow finale salvo across the skyline.
+1. Save the HTML file as **`index.html`**.
+2. Double-click **`index.html`** to open it in any modern web browser (Chrome, Edge, Safari, Firefox).
+3. No build step, server, or external libraries are required.
 
-Pure Dot-Pixel Typography: Samples text onto an offscreen canvas to render every letter and digit as individual glowing sparks with subtle hover jitter and cross-flare sparkles.
+---
 
-Atmospheric Night Scene:
+## Controls & Shortcuts
 
-High-DPI responsive canvas rendering with twinkling stars, subtle nebula wash, drifting backlit clouds, and occasional shooting stars.
+| Control | Action | Keyboard Shortcut |
+| :--- | :--- | :--- |
+| **Tap / Click Sky** | Launch a custom firework rocket | — |
+| **⏸ Pause / ▶ Play** | Toggle animation playback | `Space` |
+| **↻ Replay** | Restart the 12.6s show from the beginning | `R` |
+| **🔇 / 🔊 Sound** | Toggle synthesized firework audio (Web Audio API) | `M` |
+| **Palette** | Cycle between Champagne Gold, Warm Ember, and Silver Night | — |
+| **Scrubber** | Jump to any timestamp in the 12.6s timeline | — |
 
-Dynamic sky illumination flashes reacting to every explosion.
+---
 
-Two-layer city skyline featuring blinking aviation beacons, lit windows, and an illuminated midnight clock tower (12:00).
+## Customization
 
-Real-time rippling water reflections mirroring the city lights, fireworks, sky flashes, and dot-pixel text.
+You can easily customize the animation by editing the JavaScript constants inside `index.html`:
 
-Realistic Physics & Audio:
+* **Change the Year or Message:** Update the strings inside `buildPixelWords()` (`"Happy New Year"` and `"2027"`).
+* **Modify Color Palettes:** Edit the `THEMES` array (`bgTop`, `bgMid`, `textPalette`, `burstColors`).
+* **Adjust Loop Duration:** Change the `CYCLE` constant (default: `12.6` seconds).
 
-Gravity, air drag, spark trails, strobes, secondary crackles, internally lit smoke puffs, and expanding shockwave rings.
+---
 
-Optional synthesized Web Audio API booms and crackles (no external audio files needed).
+## Browser Support
 
-Interactive Controls:
+Works smoothly in all modern desktop and mobile browsers supporting:
+* HTML5 `<canvas>`
+* `ResizeObserver`
+* Web Audio API *(optional, user-triggered)*
+* CSS `backdrop-filter` and `100dvh`
 
-Click / Tap anywhere in the sky to launch custom firework rockets.
+---
 
-Minimal glassmorphic control pill with Pause / Play, Replay, and Sound: On / Off toggles.
+## License
 
-🚀 Getting Started
-
-No installation, build tools, or external dependencies are required.
-
-Save the HTML code as index.html.
-
-Double-click index.html to open it in any modern web browser (Chrome, Edge, Safari, Firefox).
-
-(Optional) Click Sound: Off in the bottom-right control pill to enable Web Audio firework effects.
-
-Click or tap anywhere above the skyline to launch your own fireworks at any time.
-
-📁 Project Structure
-
-.
-├── index.html   # Complete self-contained HTML, CSS, and Canvas animation
-└── README.md    # Project documentation
-
-
-🛠️ Customization
-
-You can easily customize the animation directly inside index.html:
-
-Change the year or greeting: Locate buildMainTextDots() and update "Happy New Year" and "2027".
-
-Adjust the show duration: Modify the CYCLE constant (default: 12.6 seconds).
-
-Edit firework colors: Update the hex and RGB values inside the PALETTE array.
-
-Tune dot density: Adjust the step value in buildMainTextDots() and buildCountdownDots().
-
-🌐 Browser Compatibility
-
-Works on all modern desktop and mobile browsers supporting HTML5 Canvas, requestAnimationFrame, and the Web Audio API.
+Free to use, modify, and share for personal and educational projects.
